@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:794px;font:14px Arial,sans-serif;background:#e3f2fd}
+header{background:#0d47a1;color:#fff;padding:18px;text-align:center}
+header h1{margin:4px 0}
+nav{background:#1565c0;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 12px;font-weight:bold;text-decoration:none}
+h2{color:#0d47a1;margin:4px 0 6px}
+.box{background:#fff;border:1px solid #0d47a1;border-left:6px solid #0d47a1;padding:4px 16px 10px;margin:10px 20px}
+table{width:100%;border-collapse:collapse}
+th{background:#0d47a1;color:#fff;padding:6px}
+td{border:1px solid #0d47a1;padding:6px}
+footer{background:#1565c0;color:#fff;text-align:center;padding:14px}
+button{background:#0d47a1;color:#fff;padding:8px 18px;border:none;cursor:pointer}button:hover{opacity:.85}.grn{background:#2e7d32}textarea{width:95%;border:1px solid #0d47a1;padding:5px}.ok{color:#2e7d32;font-weight:bold}.stat{display:inline-block;width:140px;padding:8px;margin:4px 6px 4px 0;color:#fff;text-align:center}.stat b{font-size:24px}.s1{background:#1565c0}.s2{background:#2e7d32}.s3{background:#ef6c00}.s4{background:#c62828}td{text-align:left}
+</style>
+</head>
+<body>
+
+<header><h1>Student Portal</h1><p>Chitkara University | Session 2026-27</p></header>
+<nav><a href="#home">Home</a> <a href="#courses">My Courses</a> <a href="#notices">Notices</a> <a href="#feedback">Feedback</a></nav>
+<div class="box" id="home"><h2>Welcome, Priyanshi!</h2><p>Roll No: 2610990620 | B.E. (CSE) Sem 1</p>
+<div class="stat s1"><b>90%</b><br>Attendance</div><div class="stat s2"><b>5</b><br>Courses</div><div class="stat s3"><b>3</b><br>Labs</div><div class="stat s4"><b>2</b><br>Pending Tasks</div>
+<p><button type="button" onclick="alert('Attendance: 90%')">View Attendance</button> <button type="button" class="grn" onclick="document.getElementById('tt').textContent='Timetable downloaded (demo).'">Download Timetable</button></p>
+<p id="tt" class="ok"></p></div>
+<div class="box" id="courses"><h2>My Courses</h2><table><tr><th>Course</th><th>Faculty</th><th>Attendance</th></tr>
+<tr><td>Introduction to Web Technologies</td><td>Dr. Chetna Sharma</td><td>92%</td></tr><tr><td>Programming in C</td><td>Faculty A</td><td>88%</td></tr><tr><td>Engineering Mathematics</td><td>Faculty B</td><td>85%</td></tr></table></div>
+<div class="box" id="notices"><h2>Notices</h2><ul><li>Practical file submission is due this month.</li><li>Mid-semester exams start next month.</li><li>Library is open till 8:00 PM.</li></ul></div>
+<div class="box" id="feedback"><h2>Feedback Form</h2>
+<form onsubmit="document.getElementById('msg').textContent='Thank you! Feedback submitted.';this.reset();return false;">
+<label for="fb">Your feedback:</label><br><textarea id="fb" rows="3" required></textarea><br><br>
+<button type="submit">Submit</button><p id="msg" class="ok" role="status"></p></form></div>
+<footer>Student Portal | Help: portal@chitkara.edu.in</footer>
+
+</body>
+</html>

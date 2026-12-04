@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Student Page</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:794px;font:14px Arial,sans-serif;background:#f3e5f5}
+header{background:#4a148c;color:#fff;padding:18px;text-align:center}
+header h1{margin:4px 0}
+nav{background:#6a1b9a;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 12px;font-weight:bold;text-decoration:none}
+h2{color:#4a148c;margin:4px 0 6px}
+.box{background:#fff;border:1px solid #4a148c;border-left:6px solid #4a148c;padding:4px 16px 10px;margin:10px 20px}
+table{width:100%;border-collapse:collapse}
+th{background:#4a148c;color:#fff;padding:6px}
+td{border:1px solid #4a148c;padding:6px}
+footer{background:#6a1b9a;color:#fff;text-align:center;padding:14px}
+.skip{background:#fff176;padding:4px 10px;display:block}a:focus,input:focus,button:focus,textarea:focus{outline:3px solid #ff6f00}input[type=text],input[type=email]{padding:5px;width:260px;border:1px solid #4a148c}textarea{width:90%;border:1px solid #4a148c;padding:5px}button{background:#4a148c;color:#fff;padding:8px 22px;border:none}td{text-align:left}caption{font-weight:bold;color:#4a148c;padding:4px}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+<header><h1>Accessible Student Page</h1><p>Designed to be usable by everyone</p></header>
+<nav aria-label="Main navigation"><a href="#main">Home</a> <a href="#profile">Profile</a> <a href="#contact">Contact</a> <a href="#features">Features</a></nav>
+<main id="main">
+<section class="box" id="profile" aria-labelledby="ph"><h2 id="ph">Student Profile</h2>
+<img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22160%22%3E%3Crect%20width%3D%22300%22%20height%3D%22160%22%20fill%3D%22%234a148c%22/%3E%3Ctext%20x%3D%2212%22%20y%3D%22150%22%20fill%3D%22%23fff%22%20font-size%3D%2214%22%20font-family%3D%22Arial%22%3EStudent%3C/text%3E%3C/svg%3E" alt="Profile picture of Priyanshi Jain, B.E. CSE student" width="100" height="53" style="float:right">
+<p>Name: Priyanshi Jain<br>Roll No: 2610990620<br>Course: B.E. (CSE), Semester 1</p>
+<p>This page uses alt text, labels, keyboard navigation and high-contrast colours.</p></section>
+<section class="box" id="contact" aria-labelledby="ch"><h2 id="ch">Contact Form</h2>
+<form action="#" method="post">
+<label for="sn">Full Name (required):</label><br><input type="text" id="sn" name="sn" required aria-required="true" autocomplete="name"><br><br>
+<label for="sm">Email (required):</label><br><input type="email" id="sm" name="sm" required aria-required="true" autocomplete="email"><br><br>
+<fieldset><legend>Preferred Contact Method</legend>
+<input type="radio" id="em" name="pc" value="email"><label for="em"> Email</label>
+<input type="radio" id="ph2" name="pc" value="phone"><label for="ph2"> Phone</label></fieldset><br>
+<label for="ms">Message:</label><br><textarea id="ms" name="ms" rows="3"></textarea><br><br>
+<button type="submit">Send</button></form></section>
+<section class="box" id="features" aria-labelledby="fh"><h2 id="fh">Accessibility Features Used</h2>
+<table><caption>Features and their benefits</caption><tr><th scope="col">Feature</th><th scope="col">Benefit</th></tr>
+<tr><td>alt text on images</td><td>Screen readers describe pictures</td></tr><tr><td>label for each input</td><td>Clear fields, bigger click area</td></tr>
+<tr><td>skip link and focus outline</td><td>Keyboard-only navigation</td></tr><tr><td>semantic tags and ARIA</td><td>Clear structure for assistive tools</td></tr></table></section>
+</main>
+<footer><p>2026 Chitkara University | Accessibility help: access@chitkara.edu.in</p></footer>
+
+</body>
+</html>

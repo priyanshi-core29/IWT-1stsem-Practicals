@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu - Flexbox</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:794px;font:14px Arial,sans-serif;background:#fff3e0}
+header{background:#e65100;color:#fff;padding:18px;text-align:center}
+header h1{margin:4px 0}
+nav{background:#bf360c;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 12px;font-weight:bold;text-decoration:none}
+h2{color:#e65100;margin:4px 0 6px}
+.box{background:#fff;border:1px solid #e65100;border-left:6px solid #e65100;padding:4px 16px 10px;margin:10px 20px}
+table{width:100%;border-collapse:collapse}
+th{background:#e65100;color:#fff;padding:6px}
+td{border:1px solid #e65100;padding:6px}
+footer{background:#bf360c;color:#fff;text-align:center;padding:14px}
+.fnav{display:flex;justify-content:space-around}.mh{margin:8px 20px}.menu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding:8px 20px}.item{flex:1 1 30%;background:#fff;border:2px solid #e65100;padding:8px;text-align:center}.item img{width:100%;height:90px}.item h3{margin:6px 0 2px;color:#bf360c}.price{display:inline-block;background:#e65100;color:#fff;padding:2px 10px;font-weight:bold}.specials{display:flex;flex-direction:row-reverse;justify-content:center;align-items:center;gap:12px;padding:8px 20px}.specials div{flex:1;background:#ffcc80;border:2px dashed #e65100;padding:12px 6px;text-align:center;font-weight:bold}td{text-align:center}
+</style>
+</head>
+<body>
+
+<header><h1>Chitkara Cafe Menu</h1><p>Fresh food served daily | Designed by Priyanshi Jain</p></header>
+<nav class="fnav"><a href="#">Home</a><a href="#">Menu</a><a href="#">Offers</a><a href="#">Contact</a></nav>
+<h2 class="mh">Our Menu</h2>
+<div class="menu"><div class="item"><img src="Paneer_Tikka.jpg" alt="Paneer Tikka"><h3>Paneer Tikka</h3><span class="price">Rs. 180</span></div><div class="item"><img src="Burger.jpg" alt="Veg Burger"><h3>Veg Burger</h3><span class="price">Rs. 120</span></div><div class="item"><img src="Pizza.jpg" alt="Margherita Pizza"><h3>Margherita Pizza</h3><span class="price">Rs. 250</span></div><div class="item"><img src="Pasta.jpg" alt="Pasta Alfredo"><h3>Pasta Alfredo</h3><span class="price">Rs. 200</span></div><div class="item"><img src="dosa.jpg" alt="Masala Dosa"><h3>Masala Dosa</h3><span class="price">Rs. 110</span></div><div class="item"><img src="shake.jpg"alt="Chocolate Shake"><h3>Chocolate Shake</h3><span class="price">Rs. 90</span></div><div class="item"><img src="rolls.jpg" alt="Spring Rolls"><h3>Spring Rolls</h3><span class="price">Rs. 100</span></div><div class="item"><img src="samosa.jpg" alt="Samosa (2 pcs)"><h3>Samosa (2 pcs)</h3><span class="price">Rs. 40</span></div><div class="item"><img src="coffee.jpg" alt="Cold Coffee"><h3>Cold Coffee</h3><span class="price">Rs. 80</span></div></div>
+<h2 class="mh">Today's Specials (row-reverse)</h2>
+<div class="specials"><div>Combo 1<br>Burger + Shake</div><div>Combo 2<br>Pizza + Pasta</div><div>Combo 3<br>Dosa + Shake</div></div>
+
+<footer>Open daily 9:00 AM - 9:00 PM | Chitkara University Cafe</footer>
+
+</body>
+</html>

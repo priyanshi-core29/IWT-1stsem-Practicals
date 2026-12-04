@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:794px;font:14px Arial,sans-serif;background:#e8eaf6}
+header{background:#283593;color:#fff;padding:18px;text-align:center}
+header h1{margin:4px 0}
+nav{background:#1a237e;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 12px;font-weight:bold;text-decoration:none}
+h2{color:#283593;margin:4px 0 6px}
+.box{background:#fff;border:1px solid #283593;border-left:6px solid #283593;padding:4px 16px 10px;margin:10px 20px}
+table{width:100%;border-collapse:collapse}
+th{background:#283593;color:#fff;padding:6px}
+td{border:1px solid #283593;padding:6px}
+footer{background:#1a237e;color:#fff;text-align:center;padding:14px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}label{font-weight:bold;color:#283593;display:block;margin-bottom:3px}input[type=text],input[type=password],input[type=date],input[type=email],input[type=number],select,textarea{width:100%;padding:6px;border:1px solid #283593}button,input[type=submit],input[type=reset]{color:#fff;border:none;padding:8px 22px;background:#283593;margin-right:6px}.red{background:#c62828!important}.grey{background:#555!important}.full{grid-column:1/3}@media(max-width:560px){.g{grid-template-columns:1fr}.full{grid-column:1}}
+</style>
+</head>
+<body>
+
+<header><h1>Student Registration Form</h1><p>Chitkara University - Online Admission Portal</p></header>
+<nav><a href="#">Home</a> <a href="#">Courses</a> <a href="#">Register</a> <a href="#">Contact</a></nav>
+<div class="box"><h2>Personal Details</h2>
+<form action="#" method="post"><div class="g">
+<div><label for="n">Full Name</label><input type="text" id="n" name="name" value="Priyanshi Jain"></div>
+<div><label for="f">Father's Name</label><input type="text" id="f" name="father"></div>
+<div><label for="r">Roll No</label><input type="text" id="r" name="roll" value="2610990620"></div>
+<div><label for="d">Date of Birth</label><input type="date" id="d" name="dob"></div>
+<div><label for="e">Email</label><input type="text" id="e" name="email"></div>
+<div><label for="m">Mobile</label><input type="text" id="m" name="mobile"></div>
+<div><label for="p">Password</label><input type="password" id="p" name="pass"></div>
+<div><label for="cp">Confirm Password</label><input type="password" id="cp" name="cpass"></div>
+<div class="full"><label>Gender</label><input type="radio" name="gender" value="Female"> Female <input type="radio" name="gender" value="Male"> Male <input type="radio" name="gender" value="Other"> Other</div>
+</div>
+<h2>Academic Details</h2><div class="g">
+<div><label for="c">Course</label><select id="c" name="course"><option>B.E. CSE</option><option>B.E. ECE</option><option>B.E. ME</option></select></div>
+<div><label for="s">Semester</label><select id="s" name="sem"><option>1st</option><option>2nd</option><option>3rd</option></select></div>
+<div class="full"><label>Hobbies</label><input type="checkbox" name="h1"> Coding <input type="checkbox" name="h2"> Music <input type="checkbox" name="h3"> Sports <input type="checkbox" name="h4"> Reading <input type="checkbox" name="h5"> Travel</div>
+<div class="full"><label for="a">Address</label><textarea id="a" name="address" rows="3"></textarea></div>
+<div class="full"><label for="cm">Comments</label><textarea id="cm" name="comments" rows="3"></textarea></div>
+</div>
+<p><input type="checkbox" name="agree"> I confirm that the above details are correct.</p>
+<p><input type="submit" value="Register"><input type="reset" value="Clear" class="red"><input type="button" value="Cancel" class="grey"></p>
+</form></div>
+<div class="box"><h2>Instructions</h2><ol><li>Fill all the fields carefully.</li><li>Use your university email address.</li><li>Click Register to submit the form.</li></ol></div>
+<footer>Chitkara University | admissions@chitkara.edu.in</footer>
+
+</body>
+</html>

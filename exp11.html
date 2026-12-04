@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Styling Demo</title>
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+<!-- Internal CSS -->
+<style>
+body{font-family:Arial,sans-serif;font-size:14px;background:#f3e5f5}
+h1,h2{font-family:Georgia,serif}
+h2{color:#6a1b9a;margin:4px 0 8px;font-size:20px}
+.box{background:#fff;border:1px solid #6a1b9a;border-left:6px solid #6a1b9a;margin:10px 20px;padding:6px 18px 10px}
+.c1{background:purple}.c2{background:#00897b}.c3{background:rgb(230,81,0)}.c4{background:hsl(210,80%,45%)}
+#units div{background:#ab47bc;color:#fff;margin:4px 0;padding:4px 8px}
+#w1{width:200px}#w2{width:50%}#w3{width:25em}#w4{width:60vw}
+.serif{font-family:Georgia,serif;font-size:20px;font-weight:bold}
+.mono{font-family:"Courier New",monospace;font-size:16px;font-style:italic}
+.upper{text-transform:uppercase;letter-spacing:3px}
+.line{text-decoration:underline}
+.shadow{text-shadow:2px 2px 4px #999;font-size:22px}
+.para{line-height:1.6;text-align:justify}
+</style>
+</head>
+<body>
+<!-- Inline CSS -->
+<h1 style="color:white;background-color:#6a1b9a;padding:18px;margin:0;text-align:center;">CSS Styling Demo - Priyanshi Jain</h1>
+<div class="box"><h2>1. Three Ways to Add CSS</h2>
+<table><tr><th>Type</th><th>Where it is written</th><th>Used in this page</th></tr>
+<tr><td>Inline</td><td>style attribute of a tag</td><td>Main heading</td></tr>
+<tr><td>Internal</td><td>&lt;style&gt; tag in head</td><td>Colours, fonts, boxes</td></tr>
+<tr><td>External</td><td>Separate style.css file</td><td>Table, swatches, footer</td></tr></table></div>
+<div class="box"><h2>2. Selectors and Colours</h2>
+<p>Selectors used: element (<code>h2</code>), class (<code>.box</code>), id (<code>#units</code>) and group (<code>h1, h2</code>).</p>
+<span class="swatch c1">Name: purple</span><span class="swatch c2">Hex: #00897b</span><span class="swatch c3">rgb(230, 81, 0)</span><span class="swatch c4">hsl(210, 80%, 45%)</span></div>
+<div class="box" id="units"><h2>3. Units</h2>
+<div id="w1">200px (absolute)</div><div id="w2">50% (of parent)</div><div id="w3">25em (font size)</div><div id="w4">60vw (viewport width)</div></div>
+<div class="box"><h2>4. Typography</h2>
+<p class="serif">Georgia, serif, 20px, bold</p><p class="mono">Courier New, monospace, 16px, italic</p><p>Arial, sans-serif, 14px, normal</p></div>
+<div class="box"><h2>5. Basic Text Styling</h2>
+<p class="upper">uppercase with letter spacing</p>
+<p class="line">Underlined text &nbsp; <span class="shadow">Text shadow</span></p>
+<p class="para">This paragraph uses line-height 1.6 and justified alignment. Good spacing makes long text easy to read.</p></div>
+<footer>2026 Priyanshi Jain | CSS Types Demonstration</footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Cards - Box Model</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:794px;font:14px Arial,sans-serif;background:#e3f2fd}
+header{background:#0d47a1;color:#fff;padding:18px;text-align:center}
+header h1{margin:4px 0}
+nav{background:#0d47a1;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 12px;font-weight:bold;text-decoration:none}
+h2{color:#0d47a1;margin:4px 0 6px}
+.box{background:#fff;border:1px solid #0d47a1;border-left:6px solid #0d47a1;padding:4px 16px 10px;margin:10px 20px}
+table{width:100%;border-collapse:collapse}
+th{background:#0d47a1;color:#fff;padding:6px}
+td{border:1px solid #0d47a1;padding:6px}
+footer{background:#0d47a1;color:#fff;text-align:center;padding:14px}
+.card{display:inline-block;vertical-align:top;width:220px;height:250px;margin:8px 12px 8px 0;padding:10px;border:3px solid #0d47a1;background:#f5f9ff;text-align:center}.card img{width:100%;height:100px}.card h3{margin:6px 0 2px;color:#0d47a1}.price{color:#c62828;font-weight:bold;font-size:18px}.card button{background:#0d47a1;color:#fff;border:none;padding:7px 18px;margin-top:6px}.b1,.b2{display:inline-block;width:300px;height:90px;padding:20px;border:8px solid #ef6c00;margin:6px 14px 6px 0;background:#ffe0b2;vertical-align:top}.b1{box-sizing:content-box}.b2{box-sizing:border-box}.m{background:#ffcc80;padding:8px;text-align:center;font-weight:bold}.bo{background:#ef9a9a;padding:8px;border:3px solid #b71c1c}.pa{background:#a5d6a7;padding:8px}.co{background:#90caf9;padding:8px}td{text-align:center}
+</style>
+</head>
+<body>
+
+<header><h1>Our Products</h1><p>Card layout using the CSS box model | Priyanshi Jain</p></header>
+<div class="box"><h2>Product Cards</h2><div class="card"><img src="headphones.jpg" alt="Headphones"><h3>Headphones</h3><p>Wireless, 20 hr battery</p><span class="price">Rs. 1,999</span><br><button>Buy Now</button></div><div class="card"><img src="smartwatch.jpg" alt="Smart Watch"><h3>Smart Watch</h3><p>Heart rate, 7 day battery</p><span class="price">Rs. 2,499</span><br><button>Buy Now</button></div><div class="card"><img src="backpack.jpg" alt="Laptop Backpack"><h3>Laptop Backpack</h3><p>Waterproof, 30 litre</p><span class="price">Rs. 1,299</span><br><button>Buy Now</button></div></div>
+
+<footer>2026 Priyanshi Jain | CSS Box Model and box-sizing</footer>
+
+</body>
+</html>

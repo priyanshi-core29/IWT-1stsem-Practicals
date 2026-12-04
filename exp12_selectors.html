@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile - Selectors</title>
+<style>
+body{max-width:794px;margin:0 auto;font:14px Verdana,sans-serif;background:#e8f5e9}
+h1{background:#1b5e20;color:#fff;margin:0;padding:18px;text-align:center}
+h2{color:#1b5e20;margin:4px 0 6px;font-size:18px}
+.card{background:#fff;border:1px solid #2e7d32;margin:10px 20px;padding:6px 18px 10px}
+#student-name{color:#c62828;font-size:22px}                 /* ID selector */
+a[target="_blank"]{color:#ef6c00;font-weight:bold}           /* attribute selector */
+input[type="text"]{border:2px solid #2e7d32;padding:4px;width:180px}
+ul > li{list-style-type:square}                              /* child combinator */
+h2 + p{font-style:italic}                                    /* adjacent sibling */
+.card .skill{background:#c8e6c9;padding:1px 6px}             /* descendant + class */
+/* specificity demo */
+p{color:blue}.demo{color:green}#demo{color:red}
+/* inheritance demo */
+.parent{color:#6a1b9a;font-family:Georgia,serif;border:2px dashed #6a1b9a;padding:6px 12px}
+table{width:100%;border-collapse:collapse}
+th{background:#2e7d32;color:#fff;padding:5px}
+td{border:1px solid #2e7d32;padding:5px;text-align:center}
+footer{background:#1b5e20;color:#fff;text-align:center;padding:14px}
+</style>
+</head>
+<body>
+<h1>Student Profile Page</h1>
+<div class="card">
+<img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22300%22%20height%3D%22160%22%3E%3Crect%20width%3D%22300%22%20height%3D%22160%22%20fill%3D%22%231b5e20%22/%3E%3Ctext%20x%3D%2212%22%20y%3D%22150%22%20fill%3D%22%23fff%22%20font-size%3D%2214%22%20font-family%3D%22Arial%22%3EPriyanshi%3C/text%3E%3C/svg%3E" alt="Profile" width="90" style="float:right;border:3px solid #2e7d32">
+<h2>Basic Details</h2>
+<p>Details of the student are given below.</p>
+<p>Name: <span id="student-name">Priyanshi Jain</span></p>
+<p>Roll No: 2610990620 | B.E. (CSE) Semester 1</p>
+<p>Skills: <span class="skill">HTML5</span> <span class="skill">CSS3</span> <span class="skill">C</span></p></div>
+<div class="card"><h2>Interests and Links</h2>
+<ul><li>Web development</li><li>Reading and music</li></ul>
+<p><a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Docs (attribute selector)</a> Name: <input type="text" value="Priyanshi"></p></div>
+<div class="card"><h2>Specificity Demo</h2>
+<p>Element selector p - blue (specificity 1)</p>
+<p class="demo">Class selector .demo - green (specificity 10)</p>
+<p class="demo" id="demo">Id selector #demo - red (specificity 100)</p>
+<p class="demo" style="color:purple">Inline style - purple (specificity 1000)</p></div>
+<div class="card parent"><h2 style="color:inherit">Inheritance Demo</h2>
+<p style="color:inherit">The parent sets colour and font. Children inherit them, but the border is not inherited.</p></div>
+
+<footer>2026 Priyanshi Jain | CSS Selectors, Specificity and Inheritance</footer>
+</body>
+</html>

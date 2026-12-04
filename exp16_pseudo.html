@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo-classes and Pseudo-elements</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:794px;font:14px Arial,sans-serif;background:#fce4ec}
+header{background:#ad1457;color:#fff;padding:18px;text-align:center}
+header h1{margin:4px 0}
+nav{background:#880e4f;padding:10px;text-align:center}
+nav a{color:#fff;margin:0 12px;font-weight:bold;text-decoration:none}
+h2{color:#ad1457;margin:4px 0 6px}
+.box{background:#fff;border:1px solid #ad1457;border-left:6px solid #ad1457;padding:4px 16px 10px;margin:10px 20px}
+table{width:100%;border-collapse:collapse}
+th{background:#ad1457;color:#fff;padding:6px}
+td{border:1px solid #ad1457;padding:6px}
+footer{background:#880e4f;color:#fff;text-align:center;padding:14px}
+.pl{color:#ad1457;text-decoration:none}.pl:hover{color:#fff;background:#ad1457;padding:4px}.pl:active{color:red}.pl:focus{outline:3px solid #ff6f00}
+.sl{padding-left:20px}.sl li:first-child{font-weight:bold;color:#ad1457}.sl li:nth-child(even){background:#f8bbd0}.sl li:last-child{border-bottom:3px solid #ad1457}
+input{padding:6px;border:2px solid #999}input:focus{border-color:#ad1457;background:#fff0f5;outline:none}input:valid{border-color:#2e7d32}input:invalid{border-color:#c62828}input[type=checkbox]:checked+label{color:#2e7d32;font-weight:bold}
+.tag::before{content:"\2605 ";color:#ff6f00}.tag::after{content:" \2605";color:#ff6f00}.quote::before{content:"\201C"}.quote::after{content:"\201D"}
+.drop::first-letter{font-size:36px;font-weight:bold;color:#ad1457;float:left;margin-right:6px}.drop::first-line{font-weight:bold}.drop::selection{background:#ad1457;color:#fff}
+</style>
+</head>
+<body>
+
+<header><h1>Pseudo-classes and Pseudo-elements</h1><p>By Priyanshi Jain (2610990620)</p></header>
+<nav><a href="#a">Links</a> <a href="#b">List</a> <a href="#c">Form</a> <a href="#d">Pseudo-elements</a></nav>
+<div class="box" id="a"><h2>Link states</h2><p><a class="pl" href="https://developer.mozilla.org" target="_blank" rel="noopener">Hover, focus and click me</a></p></div>
+<div class="box" id="b"><h2>Structural pseudo-classes</h2>
+<ul class="sl"><li>First item (:first-child)</li><li>Second item (:nth-child(even))</li><li>Third item</li><li>Fourth item (:nth-child(even))</li><li>Last item (:last-child)</li></ul></div>
+<div class="box" id="c"><h2>Form pseudo-classes</h2>
+<form><input type="text" placeholder="Click to see :focus" required> <input type="email" placeholder="Email (:valid / :invalid)" required> <input type="checkbox" id="k"> <label for="k">Checked state</label></form></div>
+<div class="box" id="d"><h2>::before, ::after and others</h2>
+<p class="tag">Important notice</p><p class="quote">Pseudo-elements add content without changing the HTML.</p>
+<p class="drop">The first letter and first line of this paragraph are styled using ::first-letter and ::first-line. Select this text to see ::selection.</p></div>
+<footer>2026 Priyanshi Jain</footer>
+
+</body>
+</html>
